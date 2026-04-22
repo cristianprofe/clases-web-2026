@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="author"
+      content="alumnos de rto año de la epet 12 prox epet 30"
+    />
+    <meta
+      name="description"
+      content="pagina dedicada a veander pastas para obtener plata para viajar"
+    />
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Ravioles Caseros – Sabor auténtico, hechos en San Martín de los Andes"
+    />
+    <meta
+      property="og:description"
+      content="Ravioles frescos, artesanales y con ingredientes de primera calidad. Pedí hoy y disfrutá del verdadero sabor casero."
+    />
+    <meta
+      property="og:image"
+      content="https://tusitio.com/imagen-ravioles.jpg"
+    />
+    <meta property="og:url" content="https://tusitio.com" />
+    <meta property="og:type" content="product" />
+
+    <!-- Opcional pero recomendado -->
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content="Ravioles Caseros SMA" />
+
+    <title>Venta caritativa de pasta 2027</title>
+  </head>
+  <body>
+    <header>
+      <div>
+        <img
+          src="./assets/img.jpeg"
+          alt="montaña de fondo, con un lago naciendo de la misma, con un bote y adetro "
+        />  
+
+        <p>Ravioles 2027</p>
+      </div>
+    </header>
+  </body>
+</html>
